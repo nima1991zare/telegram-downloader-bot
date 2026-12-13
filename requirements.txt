@@ -1,0 +1,27 @@
+# --- Telegram ---
+aiogram==3.13.1
+
+# --- Download engine ---
+yt-dlp==2024.11.4
+mutagen==1.47.0            # ID3 / audio metadata tagging
+
+# --- Spotify metadata ---
+spotipy==2.24.0
+
+# --- Database ---
+SQLAlchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+
+# --- Cache / queue ---
+redis==5.2.0
+
+# --- HTTP ---
+aiohttp==3.11.7
+
+# --- Config / env ---
+pydantic==2.10.2
+pydantic-settings==2.6.1
+
+# --- Logging ---
+structlog==24.4.0
