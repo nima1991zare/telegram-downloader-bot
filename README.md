@@ -128,3 +128,14 @@ it at `./cookies/cookies.txt`, and it is mounted into the container and used by
 - **Built with:** aiogram 3.x + SQLAlchemy async + PostgreSQL + Redis + yt-dlp. Dockerized.
 - **Run:** copy `.env.example` → `.env` and fill it (see `Desktop/ALL-SECRETS.md` for which keys), then `docker compose up -d` (or `pip install -r requirements.txt && python main.py`).
 - **⚠️ Do NOT touch / never commit:** `.env` (BOT_TOKEN, API keys), `data/` (SQLite DB + media). No live secrets are committed — only `.env.example` templates ship.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
